@@ -1,0 +1,52 @@
+{
+    "_base": "https://raw.githubusercontent.com/zhouyuyang-joey/at_samples/main/",
+    "attex": "attex/at_texture_122_aqua.wav",
+    "atbass": [
+        "atbass/0.wav",
+        "atbass/1.wav"
+    ],
+    "atperc": [
+        "atperc/at_perc_boof.wav",
+        "atperc/at_perc_collect.wav",
+        "atperc/at_perc_drip.wav",
+        "atperc/at_perc_rake.wav",
+        "atperc/at_perc_shuf.wav",
+        "atperc/at_perc_tools.wav",
+        "atperc/at_perc_touch.wav",
+        "atperc/at_prc_57.wav"
+    ],
+    "atbd": [
+        "atbd/at_kick_deep.wav",
+        "atbd/at_kick_lofi.wav"
+    ],
+    "atsd": "atsd/at_snare_eight.wav",
+    "fluid": [
+        "fluid/0.wav",
+        "fluid/1.wav",
+        "fluid/2.wav",
+        "fluid/3.wav"
+    ],
+    "pads": [
+        "pads/MA_FL_110_Synth_Loop_Lento_A#.wav",
+        "pads/MA_FL_110_Synth_Loop_Vent_G#.wav",
+        "pads/MA_FL_114_Synth_Loop_Geo_D.wav",
+        "pads/MA_FL_116_Synth_Loop_Jupe_A#.wav",
+        "pads/MA_FL_118_Synth_Loop_Kelvin_A.wav",
+        "pads/MA_FL_122_Synth_Loop_Astro_B.wav"
+    ],
+    "atcymbals": "atcymbals/at_cymbal_huge.wav",
+    "vox": [
+        "vox/MO_AP_vocal_phrase_feel_light_F#maj.wav",
+        "vox/at_fx_fallingvox.wav"
+    ],
+    "atoh": "atoh/at_ophat_short.wav",
+    "noise": [
+        "noise/0.wav",
+        "noise/1.wav"
+    ],
+    "athh": "athh/at_clhat_woods.wav",
+    "frog": [
+        "frog/0.wav",
+        "frog/1.wav"
+    ]
+}
